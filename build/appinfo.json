@@ -1,0 +1,32 @@
+{
+    "displayName": "pingpongpebble",
+    "uuid": "1e4d22ce-b45e-42a8-959b-2bc1b204c105",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+        "aplite",
+        "basalt",
+        "chalk",
+        "diorite",
+        "emery",
+        "flint"
+    ],
+    "watchapp": {
+        "watchface": false
+    },
+    "messageKeys": {
+        "dummy": 10000
+    },
+    "resources": {
+        "media": []
+    },
+    "name": "pingpongpebble",
+    "shortName": "pingpongpebble",
+    "longName": "pingpongpebble",
+    "versionLabel": "1.0",
+    "companyName": "datavikingr",
+    "appKeys": {
+        "dummy": 10000
+    },
+    "capabilities": []
+}
